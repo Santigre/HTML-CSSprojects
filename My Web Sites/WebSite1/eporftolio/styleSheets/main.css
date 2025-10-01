@@ -1,28 +1,51 @@
 body{
     font-family: sans-serif;
     margin: 0px;
+    font-size: clamp(12px,1.5vw,26px);
     }
 
-.banner {
-
-    font-size: clamp(7px,1.5vw,16px);
+.navBar {
+    font-weight: bolder;
     text-align: center;
     display: flex;
     flex-direction: row;
     justify-content:space-between;
     align-content:space-between;
-    padding-left: 1vw;
-    padding-right: 1vw;
-    
-    
-
+    margin-left: 1vw;
+    margin-right: 1vw;
  
 }
 
-#navBar {
+.button a:link{
+    color: black;
+    background-color: transparent;
+    text-decoration: none;
+}
+
+.button a:hover{
+    color: white;
+    text-decoration: none;
+}
+
+.button{
+    background-color: transparent;
+    color: white;
+    padding: 0px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.button:hover {
+    background-color: black; /* Darker background on hover */
+    color: white;
+    transform: translateY(-2px); /* Slightly move button up on hover */
+}
+
+.navBar ul{
     display: flex;
     list-style:none;
-    margin:0px;
     padding:0px;
 
 }
@@ -30,6 +53,9 @@ body{
 li{
     padding-left: 10px;
     padding-right: 10px;
+}
+.welcome {
+    background-color: black;
 }
 
 .welcome img{
@@ -39,9 +65,11 @@ li{
     object-fit: scale-down;
 }
 #intro{
-    font-size: clamp(7px,1.5vw,32px);
+    font-size: clamp(15px,3vw,40px);
+    font-weight: bolder;
     position: absolute;
     display:block;
-    top: 20%;
-    left: 30%;
+    top: 10vw;
+    left: 17vw;
+    right: 10vw;
 }
