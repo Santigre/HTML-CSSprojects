@@ -1,8 +1,13 @@
-body{
+*{box-sizing:border-box}
+
+body, html {
     font-family: sans-serif;
     margin: 0px;
-    font-size: clamp(12px,1.5vw,26px);
-    }
+    padding: 0px;;
+    font-size: clamp(1vw,2vw,26px);
+}
+
+body {background:#232323; color:#fff}
 
 .navBar {
     font-weight: bolder;
@@ -11,39 +16,75 @@ body{
     flex-direction: row;
     justify-content:space-between;
     align-content:space-between;
-    margin-left: 1vw;
-    margin-right: 1vw;
  
 }
-
-.button a:link{
-    color: black;
+button{
     background-color: transparent;
-    text-decoration: none;
-}
-
-.button a:hover{
-    color: white;
-    text-decoration: none;
-}
-
-.button{
-    background-color: transparent;
-    color: white;
-    padding: 0px;
+    font-family: sans-serif;
+    font-size: clamp(9px,1vw,1.5vw);
+    height: 2.5vw;
     border: none;
-    border-radius: 5px;
     cursor: pointer;
     transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
-.button:hover {
-    background-color: black; /* Darker background on hover */
-    color: white;
-    transform: translateY(-2px); /* Slightly move button up on hover */
+button a:link{
+    color: black;
+    background-color: transparent;
+    text-decoration: none;
+    padding-left: 1vw;
+    padding-right: 1vw;
 }
 
-.navBar ul{
+
+
+button:hover {
+    background-color: grey; /* Darker background on hover */
+    /* transform: translateY(-2px); Slightly move button up on hover */
+}
+
+
+
+.opaque {
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+    opacity:0;
+    background:#d2d6f1;
+}
+.lt-ie9 .opaque {
+    display:none;
+}
+.feature {
+    position:fixed;  
+    top:0;
+    z-index:0;
+    width:100%;
+    padding-top:50%;
+    background: url(/WebSite1/eporftolio/styleSheets/images/VCC_2093.jpg) center,center, no-repeat;
+    -webkit-background-size:250%;
+       -moz-background-size:250%;
+         -o-background-size:250%;
+            background-size:150%;
+    -webkit-box-shadow: 0 -50px 20px -20px #232323 inset;
+       -moz-box-shadow: 0 -50px 20px -20px #232323 inset;
+            box-shadow: 0 -50px 20px -20px #232323 inset;
+  }
+.content {
+    position:relative;
+    z-index:1;
+    padding-top:45%;
+    width:90%;
+    margin:0
+    auto;
+}
+
+@media only screen and (min-width:36.250em) {
+  .content {width:60%; padding-top:35% }
+}
+/* .navBar ul{
     display: flex;
     list-style:none;
     padding:0px;
@@ -51,10 +92,10 @@ body{
 }
 
 li{
-    padding-left: 10px;
-    padding-right: 10px;
-}
-.welcome {
+    padding-left: 1vw;
+    padding-right: 1vw;
+} */
+/* .welcome {
     background-color: black;
 }
 
@@ -72,4 +113,4 @@ li{
     top: 10vw;
     left: 17vw;
     right: 10vw;
-}
+} */
